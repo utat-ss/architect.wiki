@@ -13,6 +13,8 @@ To create a new tradebook, follow these steps:
 1. Navigate to `tradebooks`
 1. Create a new `.ipynb` file. You may also duplicate the `template.ipynb` file to start with a template
 
+# Accessing 
+
 ## Example tradebook 
 
 
