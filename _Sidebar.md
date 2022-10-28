@@ -1,0 +1,1 @@
+![UTAT Logo](https://github.com/spacesys-finch/architect/blob/877e36108c1059a4d60305d8eb7ee47199d73806/img/utat-logo.png)
