@@ -1,20 +1,5 @@
-
-
+![alt text](img/architect-logo.png)
 # Overview
-Architect is a general purpose, extensible, .. It is being designed to support the design of the FINCH spacecraft, built by the Univerity of Toronto Aerospace team. It leverages 
-
-# Add new LUT files
-
-# Add new components
-
-# Create a tradebook
-To create a new tradebook, follow these steps:
-1. 
-1. Navigate to `tradebooks`
-1. Create a new `.ipynb` file. You may also duplicate the `template.ipynb` file to start with a template
-
-# Accessing 
-
-## Example tradebook 
+*Architect* is a general-purpose, extensible, and developer-friendly systems engineering design tool. It is built to support complex computational tradeoff analyses for the CubeSat missions undertaken by the [University of Toronto Aerospace Team](https://www.utat.ca/ "UTAT Homepage") Space Systems. At its core, it is a library of mathematical models that describe systems across various engineering domains (i.e. optical, electrical, mechanical, thermal, space systems, etc) whose interactions can be modelled analytically using an object-oriented approach.
 
 
