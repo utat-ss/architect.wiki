@@ -1,4 +1,4 @@
-Architect is designed to support easy extension of the core systems library. This page will explain how. Follow the environment setup instructions in the [README](README.md) before starting.
+Architect is designed to support easy extension of the core systems library. This page will explain how. Follow the environment setup instructions in the [README](../README.md) before starting.
 
 The general workflow for introducing extensions is roughly:
 1. Create a new branch off `main`
