@@ -20,4 +20,4 @@ x_hyper, y_hyper = hypercast(a, b)
 
 z = some_function(a, b)
 ```
-
+What's happening under the hood is... (picture of hypercube)
