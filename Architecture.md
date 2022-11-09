@@ -11,6 +11,8 @@ Let's describe each in turn.
 # Systems
 Systems form the backbone of Architect; they are individual collections of mathematical models, represented as classes.
 
+Mathematical models are described in UTAT's [Mathematical Modelling](https://www.notion.so/utat-ss/bff1d076c18a4f96a614a5854de1f4ca?v=a79ceef268124e65b7b47da359eefbcb) database
+
 # Tradebooks
 A tradeboook is a interactive Python notebook used to conduct tradeoff analyses and visualizations. Tradebooks are the interface through which Architect's library of systems are connected together to run meaningful analyses.
 
