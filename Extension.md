@@ -36,9 +36,19 @@ Note: Navigate to `architect/systems/optical/foreoptics.py` to see an example of
 
 # Create a tradebook
 To create a new tradebook, follow these steps:
-1. 
-1. Navigate to `tradebooks`
-1. Create a new `.ipynb` file. You may also duplicate the `template.ipynb` file to start with a template
+
+1. Navigate to `architect/tradebooks`.
+2. Create a new `.ipynb` file. You may also duplicate the `template.ipynb` file to start with a template.
+- Make necessary imports from the standard library, external imports (shown below), and the project
+`# external
+import astropy.units as unit
+import numpy as np
+import pandas as pd
+import plot
+from IPython.display import display`
+- In Setup, update the constants and variables used in the pipeline as parameters, and instantiate the systems needed for the pipeline.
+- Create the pipeline for tradeoff analysis
+- Create the plot 
 
 # Accessing 
 
