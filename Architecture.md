@@ -17,6 +17,8 @@ Each System class is defined by a series of methods that describe the fundamenta
 
 For example, the foreoptic is defined by its diameter, image diameter, image area, and f-number. These properties appear in the Foreoptic System class as the methods `get_diameter`, `get_image_diameter`, `get_image_area`, and `get_f_number`.
 
+To add new Systems, see the instructions [here](https://github.com/spacesys-finch/architect/wiki/Extension#add-new-systems).
+
 # Tradebooks
 A tradebook is an interactive Python notebook used to conduct tradeoff analyses and visualizations. Tradebooks are the interface through which Architect's library of systems are connected together to run meaningful analyses.
 
