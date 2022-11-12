@@ -24,8 +24,8 @@ To add a new system, follow these steps:
 3. Select the folder that classifies the system appropriately.
 4. Select or create a `.py` file that classifies the system appropriately.
 5. Create a new System class in the `.py` file.
-     i. Initialize relevant properties of the system as data members of the class.
-     ii. Define relevant mathematical properties of the system as methods of the class.
+     - Initialize relevant properties of the system as data members of the class.
+     - Define relevant mathematical properties of the system as methods of the class.
 
 Note: Navigate to `architect/systems/optical/foreoptics.py` to see an example of a System class and modules that should be imported.
 
