@@ -40,19 +40,14 @@ To create a new tradebook, follow these steps:
 1. Navigate to `architect/tradebooks`.
 2. Create a new `.ipynb` file. You may also duplicate the `template.ipynb` file to start with a template.
      - Make necessary imports from the standard library, external imports (shown below), and the project.
-<br>
-`# external
 
-import astropy.units as unit
+`# external`
+`import astropy.units as unit`
+`import numpy as np`
+`import pandas as pd`
+`import plot`
+`from IPython.display import display`
 
-import numpy as np
-
-import pandas as pd
-
-import plot
-
-from IPython.display import display`
-<br>
      - In "Setup", update the constants and variables used in the pipeline as parameters, and instantiate the systems needed for the pipeline.
      - Create the pipeline for tradeoff analysis.
      - Create the plot.
