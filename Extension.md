@@ -16,7 +16,16 @@ To add a new LUT file, create a new `.csv` file in the [LUTs](architect/luts) di
 | 1200 | 84 |
 | 1400 | 82 |
 
-# Add new components
+# Add new systems
+To add a new system, follow these steps:
+
+1. Document the mathematical equations that define the system in UTAT's [Mathematical Modelling](https://www.notion.so/utat-ss/bff1d076c18a4f96a614a5854de1f4ca?v=a79ceef268124e65b7b47da359eefbcb) database.
+2. Navigate to `architect/systems`.
+3. Select the folder that classifies the system appropriately.
+4. Select or create a `.py` file that classifies the system appropriately.
+5. Create a new System class in the `.py` file by initializing all relevant properties from Step 1 as data members of the class and defining methods for the relevant mathematical properties of the system. 
+
+Note: Navigate to `architect/systems/optical/foreoptics.py` to see an example of a System class and modules that should be imported.
 
 # Create a tradebook
 To create a new tradebook, follow these steps:
