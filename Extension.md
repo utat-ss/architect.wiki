@@ -7,7 +7,12 @@ The general workflow for introducing extensions is roughly:
 1. Profit! 💸
 
 # Add new LUT files
-To add a new LUT file, create a new `.csv` file in the [LUTs](architect/luts) directory. If the quantities represented by the LUT have units, write these units as the header row of the file. For example, the quantum efficiency LUT for a camera sensor might look something like this:
+To add a new LUT file follow these steps.  
+
+1. Navigate to `architect/luts` . 
+2. Select the folder that correctly describes the LUT you would like the add. Currently there are two folder, `architect/luts/sensors` and `architect/luts/atmosphere` . 
+3. Create a new `.csv` and give it a name that describes the LUT well. 
+4. If the quantities represented by the LUT have units, write these units as the the header row of the file. For example, the quantum efficiency LUT for a camera sensor might look something like this:
 
 | nm   | %  |
 |------|----|
