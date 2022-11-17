@@ -25,6 +25,8 @@ To add a new LUT file follow these steps.
 To add a new system, follow these steps:
 
 1. Document the mathematical equations that define the system in UTAT's [Mathematical Modelling](https://www.notion.so/utat-ss/bff1d076c18a4f96a614a5854de1f4ca?v=a79ceef268124e65b7b47da359eefbcb) database.
+2. Navigate to the [Class Diagram for Systems](https://github.com/spacesys-finch/architect/blob/main/docs/classes.png). 
+3. Determine the parent and child classes of your system. Update the diagram with your new system. 
 2. Navigate to `architect/systems`.
 3. Select the folder that classifies the system appropriately.
 4. Select or create a `.py` file that classifies the system appropriately.
