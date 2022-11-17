@@ -42,7 +42,7 @@ After generating the plots, you can use the `style_to_matlab(fig)` function to f
 For the line and scatter plots, the axis and legend labels are taken from the column names. Furthermore, you can use LaTeX directives for rendering mathematical notation by encapsulating them in dollar signs: "$...$". Though, it is recommended to avoid using LaTeX when using facets because the value of the variable at the facets will not be rendered.
 
 
-# Multi-dimensional line plots
+# Multi-dimensional Line plots
 The line plot supports up to 4D data.
 
 ```
