@@ -42,7 +42,7 @@ After generating the plots, you can use the `style_to_matlab(fig)` function to f
 For the line and scatter plots, the axis and legend labels are taken from the column names. Furthermore, you can use LaTeX directives for rendering mathematical notation by encapsulating them in dollar signs: "$...$". Though, it is recommended to avoid using LaTeX when using facets because the value of the variable at the facets will not be rendered.
 
 
-# Multi-dimensional Line plots
+# Implmentation of Multi-dimensional plots
 The line plot supports up to 4D data.
 
 ```
@@ -61,8 +61,6 @@ fig = plot.line(
 )
 ```
 
-
-# Multi-dimensional Scatter Plots
 The scatter plot supports up to 7D data. 
 
 ```
@@ -82,8 +80,6 @@ fig = plot.scatter(
 )
 ```
 
-
-# Multidimensional 3D Scatter Plot
 The 3D scatter plot supports up to 6D data.
 
 ```
@@ -105,8 +101,6 @@ fig = plot.scatter(
 )
 ```
 
-
-# Multi-dimensional Surface Plot
 The surface plot support up to 3D data.
 
 ```
@@ -121,3 +115,12 @@ fig = plot.surface(
     show: bool = False,          # whether to show plot.
 )
 ```
+
+
+# Usage of Multi-dimensional plots
+The usage of multi-dimensional plots is essentially exactly the same as tradebooks.
+
+1. Set up environment in README
+1. Click run
+1. See plots
+1. Play with variables
